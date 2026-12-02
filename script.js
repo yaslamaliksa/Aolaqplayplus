@@ -1,7 +1,7 @@
 'use strict';
-// Illustrative packages and SAR prices only. Replace with an authorized catalog before launch.
+// PUBG prices supplied by the user; other game prices are illustrative. Verify catalog before launch.
 const games = {
-  pubg: {name:'PUBG Mobile', mark:'PUBG', packs:[['60 UC',4.99],['325 UC',24.99],['660 UC',49.99]]},
+  pubg: {name:'PUBG Mobile', mark:'PUBG', packs:[['8,100 شدة UC',250],['16,200 شدة UC',400],['32,400 شدة UC',800]]},
   freefire: {name:'Free Fire', mark:'FF', packs:[['100 Diamonds',4.99],['310 Diamonds',14.99],['520 Diamonds',24.99]]},
   roblox: {name:'Roblox', mark:'RBLX', packs:[['400 Robux',19.99],['800 Robux',39.99],['1700 Robux',79.99]]},
   cod: {name:'Call of Duty Mobile', mark:'COD', packs:[['80 CP',4.99],['420 CP',19.99],['880 CP',39.99]]},
